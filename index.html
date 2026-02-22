@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sir Lewis Hamilton | The Legacy</title>
+    <meta name="description"
+        content="Explore the legacy and achievements of Sir Lewis Hamilton, 7-time Formula 1 World Champion.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis for Smooth Scroll -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.35/dist/lenis.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div class="loader">
+        <div class="loader-text">LH44</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">LH<span class="accent">44</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#stats">Legacy</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#cta">Discover</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    style="display: none;">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2" />
+                    <path d="M12 20v2" />
+                    <path d="m4.93 4.93 1.41 1.41" />
+                    <path d="m17.66 17.66 1.41 1.41" />
+                    <path d="M2 12h2" />
+                    <path d="M20 12h2" />
+                    <path d="m6.34 17.66-1.41 1.41" />
+                    <path d="m19.07 4.93-1.41 1.41" />
+                </svg>
+            </button>
+            <button class="nav-cta">Join Team</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-bg">
+                <canvas id="hero-canvas"></canvas>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-subtitle">7-Time World Champion</p>
+                <h1 class="hero-title">LEWIS<br>HAMILTON</h1>
+                <p class="hero-desc">Defying limits and redefining greatness in Formula 1 history. Experience the legacy
+                    of the sport's most successful driver.</p>
+                <div class="scroll-indicator">
+                    <p>Scroll to Explore</p>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">The <span class="accent">Legacy</span></h2>
+                    <p class="section-subtitle">Unmatched dominance on the track</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="7">0</div>
+                        <div class="stat-label">World Championships</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="105">0</div>
+                        <div class="stat-label">Grand Prix Wins</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="104">0</div>
+                        <div class="stat-label">Pole Positions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="199">0</div>
+                        <div class="stat-label">Podium Finishes</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section id="quote" class="quote-section">
+            <div class="container">
+                <blockquote class="quote-text">
+                    "Still <span class="accent">I Rise</span>."
+                </blockquote>
+                <p class="quote-author">- Sir Lewis Hamilton</p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Visual <span class="accent">Impact</span></h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/my-content/Helmet Close-Up.jpeg" alt="Helmet Close-Up">
+                        <div class="gallery-overlay">
+                            <h3>Focus</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/my-content/Steering Wheel POV.jpeg" alt="Steering Wheel POV">
+                        <div class="gallery-overlay">
+                            <h3>Control</h3>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/my-content/Wide Track Shot.jpeg" alt="Wide Track Shot">
+                        <div class="gallery-overlay">
+                            <h3>Speed</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="cta-section">
+            <div class="container">
+                <h2 class="cta-title">Join the Journey</h2>
+                <p class="cta-desc">Stay updated on Lewis' latest endeavors on and off the track.</p>
+                <form class="cta-form" action="#" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">LH<span class="accent">44</span></div>
+            <p class="footer-copyright">&copy; 2026 Fan Tribute Page. Not officially affiliated with Lewis Hamilton.</p>
+            <div class="social-links">
+                <a href="#">IG</a>
+                <a href="#">X</a>
+                <a href="#">YT</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom App Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
